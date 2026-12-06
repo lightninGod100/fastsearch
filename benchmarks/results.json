@@ -1,0 +1,438 @@
+﻿{
+    "timestamp":  "2026-12-06 19:01:40 +05:30",
+    "system":  {
+                   "os":  "Microsoft Windows 11 Home Single Language (10.0.26300)",
+                   "cpu":  "AMD Ryzen 5 3550H with Radeon Vega Mobile Gfx",
+                   "logicalCores":  8,
+                   "ramGb":  7.4,
+                   "binarySizeKb":  1482,
+                   "indexCacheMb":  17.26
+               },
+    "accuracy":  {
+                     "totalQueries":  24,
+                     "fastSearch":  {
+                                        "top1Count":  20,
+                                        "top1Pct":  83.3,
+                                        "top3Pct":  91.7,
+                                        "mrr":  0.885,
+                                        "cliHijacks":  0
+                                    },
+                     "windowsSearch":  {
+                                           "top1Count":  13,
+                                           "top1Pct":  54.2,
+                                           "top3Pct":  58.3,
+                                           "mrr":  0.562,
+                                           "cliHijacks":  0
+                                       },
+                     "rows":  [
+                                  {
+                                      "query":  "codex",
+                                      "category":  "msix_mismatch",
+                                      "fastSearchTop1":  "ChatGPT [App]",
+                                      "fastSearchRank":  1,
+                                      "fastSearchMs":  7.769,
+                                      "windowsTop1":  "OpenAI.Codex_2p2nqsd0c76g0",
+                                      "windowsRank":  1,
+                                      "windowsMs":  168.08,
+                                      "note":  "MSIX PackageName=OpenAI.Codex vs DisplayName=ChatGPT; must beat codex.exe CLI"
+                                  },
+                                  {
+                                      "query":  "calc",
+                                      "category":  "app",
+                                      "fastSearchTop1":  "Calculator [App]",
+                                      "fastSearchRank":  1,
+                                      "fastSearchMs":  7.388,
+                                      "windowsTop1":  "Calculator",
+                                      "windowsRank":  1,
+                                      "windowsMs":  156.944,
+                                      "note":  "Built-in MSIX app prefix"
+                                  },
+                                  {
+                                      "query":  "code",
+                                      "category":  "gui_vs_cli",
+                                      "fastSearchTop1":  "code [App]",
+                                      "fastSearchRank":  4,
+                                      "fastSearchMs":  7.922,
+                                      "windowsTop1":  "T3 Code (Beta)",
+                                      "windowsRank":  2,
+                                      "windowsMs":  502.257,
+                                      "note":  "GUI IDE must outrank CLI shims"
+                                  },
+                                  {
+                                      "query":  "vsc",
+                                      "category":  "acronym",
+                                      "fastSearchTop1":  "Visual Studio Code [App]",
+                                      "fastSearchRank":  1,
+                                      "fastSearchMs":  5.607,
+                                      "windowsTop1":  ".vscode",
+                                      "windowsRank":  0,
+                                      "windowsMs":  101.128,
+                                      "note":  "Acronym lookup"
+                                  },
+                                  {
+                                      "query":  "terminal",
+                                      "category":  "app",
+                                      "fastSearchTop1":  "Terminal [App]",
+                                      "fastSearchRank":  1,
+                                      "fastSearchMs":  6.432,
+                                      "windowsTop1":  "Terminal",
+                                      "windowsRank":  1,
+                                      "windowsMs":  145.778,
+                                      "note":  "Windows Terminal MSIX app"
+                                  },
+                                  {
+                                      "query":  "notepad",
+                                      "category":  "app",
+                                      "fastSearchTop1":  "Notepad [App]",
+                                      "fastSearchRank":  1,
+                                      "fastSearchMs":  5.972,
+                                      "windowsTop1":  "Notepad",
+                                      "windowsRank":  1,
+                                      "windowsMs":  94.918,
+                                      "note":  "Standard desktop editor"
+                                  },
+                                  {
+                                      "query":  "chrome",
+                                      "category":  "app",
+                                      "fastSearchTop1":  "chrome [App]",
+                                      "fastSearchRank":  2,
+                                      "fastSearchMs":  6.705,
+                                      "windowsTop1":  "Google Chrome",
+                                      "windowsRank":  1,
+                                      "windowsMs":  109.426,
+                                      "note":  "Installed Win32 browser"
+                                  },
+                                  {
+                                      "query":  "powertoys",
+                                      "category":  "app",
+                                      "fastSearchTop1":  "PowerToys (Preview) [App]",
+                                      "fastSearchRank":  1,
+                                      "fastSearchMs":  5.569,
+                                      "windowsTop1":  "PowerToys (Preview)",
+                                      "windowsRank":  1,
+                                      "windowsMs":  93.273,
+                                      "note":  "Installed utility app"
+                                  },
+                                  {
+                                      "query":  "env",
+                                      "category":  "setting",
+                                      "fastSearchTop1":  "Edit System Environment Variables [Control]",
+                                      "fastSearchRank":  1,
+                                      "fastSearchMs":  6.967,
+                                      "windowsTop1":  "api-ms-win-core-processenvironment-l1-1-0.dll",
+                                      "windowsRank":  0,
+                                      "windowsMs":  195.546,
+                                      "note":  "Classic Windows 7 env-var shortcut"
+                                  },
+                                  {
+                                      "query":  "display",
+                                      "category":  "setting",
+                                      "fastSearchTop1":  "Display Settings [Setting]",
+                                      "fastSearchRank":  1,
+                                      "fastSearchMs":  6.239,
+                                      "windowsTop1":  "display_priority.j2",
+                                      "windowsRank":  1,
+                                      "windowsMs":  125.225,
+                                      "note":  "Windows Display settings"
+                                  },
+                                  {
+                                      "query":  "wifi",
+                                      "category":  "setting",
+                                      "fastSearchTop1":  "Wi-Fi Settings [Setting]",
+                                      "fastSearchRank":  1,
+                                      "fastSearchMs":  4.916,
+                                      "windowsTop1":  "(none)",
+                                      "windowsRank":  0,
+                                      "windowsMs":  93.032,
+                                      "note":  "Network Wi-Fi settings"
+                                  },
+                                  {
+                                      "query":  "bluetooth",
+                                      "category":  "setting",
+                                      "fastSearchTop1":  "Bluetooth \u0026 Devices [Setting]",
+                                      "fastSearchRank":  1,
+                                      "fastSearchMs":  6.164,
+                                      "windowsTop1":  "QtBluetooth",
+                                      "windowsRank":  1,
+                                      "windowsMs":  110.988,
+                                      "note":  "Bluetooth devices settings"
+                                  },
+                                  {
+                                      "query":  "uninstall",
+                                      "category":  "setting",
+                                      "fastSearchTop1":  "Deactivate MATLAB R2021a [App]",
+                                      "fastSearchRank":  2,
+                                      "fastSearchMs":  5.248,
+                                      "windowsTop1":  "Uninstall IDM",
+                                      "windowsRank":  0,
+                                      "windowsMs":  98.713,
+                                      "note":  "Add/Remove Programs alias"
+                                  },
+                                  {
+                                      "query":  "sound",
+                                      "category":  "setting",
+                                      "fastSearchTop1":  "Sound Recorder [App]",
+                                      "fastSearchRank":  1,
+                                      "fastSearchMs":  5.716,
+                                      "windowsTop1":  "Sound Recorder",
+                                      "windowsRank":  1,
+                                      "windowsMs":  109.033,
+                                      "note":  "Audio/Sound settings"
+                                  },
+                                  {
+                                      "query":  "startup",
+                                      "category":  "setting",
+                                      "fastSearchTop1":  "Startup Apps [Setting]",
+                                      "fastSearchRank":  1,
+                                      "fastSearchMs":  5.596,
+                                      "windowsTop1":  "Startup",
+                                      "windowsRank":  0,
+                                      "windowsMs":  104.106,
+                                      "note":  "Startup apps settings"
+                                  },
+                                  {
+                                      "query":  "firewall",
+                                      "category":  "setting",
+                                      "fastSearchTop1":  "Windows Defender Firewall with Advanced Security [App]",
+                                      "fastSearchRank":  1,
+                                      "fastSearchMs":  5.996,
+                                      "windowsTop1":  "Windows Defender Firewall with Advanced Security",
+                                      "windowsRank":  1,
+                                      "windowsMs":  91.482,
+                                      "note":  "Windows Firewall applet"
+                                  },
+                                  {
+                                      "query":  "disk",
+                                      "category":  "setting",
+                                      "fastSearchTop1":  "Disk Cleanup [App]",
+                                      "fastSearchRank":  1,
+                                      "fastSearchMs":  6.151,
+                                      "windowsTop1":  "Disk Cleanup",
+                                      "windowsRank":  1,
+                                      "windowsMs":  120.72,
+                                      "note":  "Disk admin tool"
+                                  },
+                                  {
+                                      "query":  "services",
+                                      "category":  "setting",
+                                      "fastSearchTop1":  "Services [App]",
+                                      "fastSearchRank":  0,
+                                      "fastSearchMs":  5.620,
+                                      "windowsTop1":  "Services",
+                                      "windowsRank":  0,
+                                      "windowsMs":  110.291,
+                                      "note":  "Windows Services MSC"
+                                  },
+                                  {
+                                      "query":  "tm",
+                                      "category":  "acronym",
+                                      "fastSearchTop1":  "Task Manager [App]",
+                                      "fastSearchRank":  1,
+                                      "fastSearchMs":  6.383,
+                                      "windowsTop1":  "aboutme.png",
+                                      "windowsRank":  0,
+                                      "windowsMs":  563.374,
+                                      "note":  "Two-letter acronym for Task Manager"
+                                  },
+                                  {
+                                      "query":  "regedit",
+                                      "category":  "setting",
+                                      "fastSearchTop1":  "Registry Editor [App]",
+                                      "fastSearchRank":  1,
+                                      "fastSearchMs":  5.617,
+                                      "windowsTop1":  "regedit.py",
+                                      "windowsRank":  1,
+                                      "windowsMs":  97.053,
+                                      "note":  "Registry Editor"
+                                  },
+                                  {
+                                      "query":  "fastsearch",
+                                      "category":  "file_or_app",
+                                      "fastSearchTop1":  "FastSearch [App]",
+                                      "fastSearchRank":  1,
+                                      "fastSearchMs":  6.108,
+                                      "windowsTop1":  "FastSearch",
+                                      "windowsRank":  1,
+                                      "windowsMs":  89.565,
+                                      "note":  "Project app/folder"
+                                  },
+                                  {
+                                      "query":  "pe_inspector",
+                                      "category":  "file_substring",
+                                      "fastSearchTop1":  "pe_inspector.h [.h]",
+                                      "fastSearchRank":  1,
+                                      "fastSearchMs":  17.793,
+                                      "windowsTop1":  "(none)",
+                                      "windowsRank":  0,
+                                      "windowsMs":  95.89,
+                                      "note":  "Exact source filename substring"
+                                  },
+                                  {
+                                      "query":  "app_indexer",
+                                      "category":  "file_substring",
+                                      "fastSearchTop1":  "app_indexer.h [.h]",
+                                      "fastSearchRank":  1,
+                                      "fastSearchMs":  21.897,
+                                      "windowsTop1":  "(none)",
+                                      "windowsRank":  0,
+                                      "windowsMs":  110.353,
+                                      "note":  "Exact source filename substring"
+                                  },
+                                  {
+                                      "query":  "frecency",
+                                      "category":  "file_substring",
+                                      "fastSearchTop1":  "frecency.h [.h]",
+                                      "fastSearchRank":  1,
+                                      "fastSearchMs":  5.987,
+                                      "windowsTop1":  "(none)",
+                                      "windowsRank":  0,
+                                      "windowsMs":  120.475,
+                                      "note":  "Substring filename across repo + AppData"
+                                  }
+                              ]
+                 },
+    "freshness":  {
+                      "fastSearch":  [
+                                         {
+                                             "folder":  "Downloads",
+                                             "path":  "%USERPROFILE%\\Downloads",
+                                             "createMs":  46.68,
+                                             "renameMs":  64.55,
+                                             "deleteMs":  17.23
+                                         },
+                                         {
+                                             "folder":  "Desktop",
+                                             "path":  "%USERPROFILE%\\Desktop",
+                                             "createMs":  40.07,
+                                             "renameMs":  67.37,
+                                             "deleteMs":  19.35
+                                         },
+                                         {
+                                             "folder":  "AppData\\Local\\Programs",
+                                             "path":  "%USERPROFILE%\\AppData\\Local\\Programs",
+                                             "createMs":  17.32,
+                                             "renameMs":  52.90,
+                                             "deleteMs":  18.62
+                                         }
+                                     ],
+                      "windowsSearch":  [
+                                            {
+                                                "folder":  "Downloads",
+                                                "path":  "%USERPROFILE%\\Downloads",
+                                                "createMs":  11168.2,
+                                                "renameMs":  -1,
+                                                "deleteMs":  5025.2,
+                                                "timeoutMs":  15000
+                                            },
+                                            {
+                                                "folder":  "Desktop",
+                                                "path":  "%USERPROFILE%\\Desktop",
+                                                "createMs":  10245.9,
+                                                "renameMs":  19563.1,
+                                                "deleteMs":  4950.6,
+                                                "timeoutMs":  15000
+                                            },
+                                            {
+                                                "folder":  "AppData\\Local\\Programs",
+                                                "path":  "%USERPROFILE%\\AppData\\Local\\Programs",
+                                                "createMs":  -1,
+                                                "renameMs":  -1,
+                                                "deleteMs":  -1,
+                                                "timeoutMs":  15000
+                                            }
+                                        ]
+                  },
+    "latency":  {
+                    "entryCount":  207792,
+                    "fastSearchFull":  {
+                                           "count":  200,
+                                           "meanMs":  8.806,
+                                           "p50Ms":  6.456,
+                                           "p95Ms":  18.378,
+                                           "p99Ms":  19.665,
+                                           "maxMs":  24.415
+                                       },
+                    "ablation":  {
+                                     "entryCount":  207792,
+                                     "flatBytes":  35823998,
+                                     "naiveBytes":  58971168,
+                                     "flatArena":  {
+                                                       "count":  200,
+                                                       "meanMs":  8.599,
+                                                       "p50Ms":  6.240,
+                                                       "p95Ms":  18.189,
+                                                       "p99Ms":  19.451,
+                                                       "maxMs":  22.276
+                                                   },
+                                     "naiveVector":  {
+                                                         "count":  200,
+                                                         "meanMs":  11.798,
+                                                         "p50Ms":  8.065,
+                                                         "p95Ms":  25.533,
+                                                         "p99Ms":  33.670,
+                                                         "maxMs":  59.530
+                                                     }
+                                 },
+                    "windowsSearchOledb":  {
+                                               "count":  60,
+                                               "meanMs":  142.773,
+                                               "p50Ms":  107.342,
+                                               "p95Ms":  218.013,
+                                               "p99Ms":  811.164,
+                                               "maxMs":  1074.455
+                                           },
+                    "unindexedDiskWalk":  {
+                                              "scope":  "Desktop + Documents + Downloads only (subset of disk)",
+                                              "samplesMs":  [
+                                                                20371.8,
+                                                                33077.9,
+                                                                25997.3
+                                                            ],
+                                              "medianMs":  25997.3
+                                          }
+                },
+    "coldStart":  {
+                      "freshBuildMs":  1209.91,
+                      "entries":  207793,
+                      "usedMft":  false,
+                      "trials":  5,
+                      "coldP50Ms":  30.59,
+                      "coldP95Ms":  34.57,
+                      "coldMeanMs":  31.64,
+                      "samples":  [
+                                      35.27,
+                                      31.77,
+                                      30.42,
+                                      30.59,
+                                      30.16
+                                  ]
+                  },
+    "resources":  {
+                      "fastSearch":  {
+                                         "workingSetMb":  70.8,
+                                         "privateMb":  70.5,
+                                         "idleCpuPct":  0.032,
+                                         "networkCallsPerQuery":  0
+                                     },
+                      "windowsSearch":  {
+                                            "totalWorkingSetMb":  89.6,
+                                            "totalPrivateMb":  138.7,
+                                            "processes":  [
+                                                              {
+                                                                  "name":  "SearchHost",
+                                                                  "pid":  9332,
+                                                                  "workingSetMb":  31.3,
+                                                                  "privateMb":  88.4
+                                                              },
+                                                              {
+                                                                  "name":  "SearchIndexer",
+                                                                  "pid":  4664,
+                                                                  "workingSetMb":  58.3,
+                                                                  "privateMb":  50.3
+                                                              }
+                                                          ],
+                                            "networkCallsPerQuery":  "Bing/WebView2 enabled by default"
+                                        }
+                  }
+}
+
